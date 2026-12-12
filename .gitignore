@@ -1,4 +1,6 @@
 # Python / Backend
+backend/.venv/
+.venv/
 __pycache__/
 *.py[cod]
 *$py.class
@@ -9,11 +11,17 @@ htmlcov/
 backend/.env
 backend/*.db
 backend/*.sqlite3
+*.sqlite
+*.sqlite3
 
 # Frontend
 frontend/node_modules/
+node_modules/
 frontend/dist/
+dist/
 frontend/.env
+.env.local
+.env.*.local
 frontend/.env.local
 
 # OS & Editors
